@@ -18,7 +18,11 @@ Decision support only — diagnosis, evaluation, and structured logs. No auto po
 
 Manifesto: [start-x-work/manifesto](https://github.com/start-x-work/manifesto)
 
-Forecast Manifesto (需要予測 OSS — NBD + BP-10 solver): [start-x-work/forecast-manifesto](https://github.com/start-x-work/forecast-manifesto)
+Forecast Manifesto (需要予測 OSS — NBD + BP-10 solver。この CLI には同梱しない): [start-x-work/forecast-manifesto](https://github.com/start-x-work/forecast-manifesto)
+
+Creative (表現の禁止条件。この CLI には同梱しない): [start-x-work/mos-creative](https://github.com/start-x-work/mos-creative)
+
+Video (編集パイプライン。この CLI には同梱しない): [start-x-work/mos-video](https://github.com/start-x-work/mos-video)
 
 Commercial Marketing-OS: [marketing-os.jp](https://marketing-os.jp)
 
