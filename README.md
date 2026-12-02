@@ -6,9 +6,14 @@ Single entry point for the three Marketing-OS OSS pillars: SEO, Ads, and Social.
 npx @start-x-work/marketing-os seo audit llmo https://example.com
 npx @start-x-work/marketing-os ads campaign analyze '{"name":"Brand","budget":100000,"adGroups":[]}'
 npx @start-x-work/marketing-os social post evaluate "Hello world" --platform x
+npx @start-x-work/marketing-os decision validate --dir ./decisions
 ```
 
 Each pillar remains available standalone as `@start-x-work/mos-seo`, `mos-ads`, and `mos-social`.
+
+`decision` keeps records as JSON files in `./decisions`. 手元のファイルまで。チームでの共有・通知・自動の照合は Marketing-OS。
+
+`mcp` speaks MCP over stdin and stdout. It does not open a port, and it does not define a tool that writes.
 
 **Quickstart:** [docs/QUICKSTART.md](./docs/QUICKSTART.md) — 横断入口と各 Web BYOK リンク
 
