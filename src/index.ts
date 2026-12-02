@@ -70,6 +70,9 @@ const main = defineCommand({
     seo: loadPillar("seo"),
     ads: loadPillar("ads"),
     social: loadPillar("social"),
+    decision: () =>
+      import("./decision/command").then((module) => module.default),
+    mcp: () => import("./mcp/command").then((module) => module.default),
   },
 });
 
