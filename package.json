@@ -1,6 +1,6 @@
 {
   "name": "@start-x-work/marketing-os",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "type": "module",
   "license": "Apache-2.0",
@@ -14,7 +14,8 @@
     "marketing-os": "./dist/index.cjs"
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE"
   ],
   "publishConfig": {
     "access": "public"
@@ -22,7 +23,8 @@
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run",
+    "lint": "biome check ."
   },
   "dependencies": {
     "@start-x-work/mos-ads": "^0.1.2",
@@ -32,6 +34,7 @@
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.4.15",
     "@types/node": "^25.9.1",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
